@@ -1,8 +1,21 @@
+# environment
 venv/
+.venv/
 __pycache__/
 *.pyc
+
+# data & models (large / regenerated)
 dataset_abjad_2hands.csv
 dataset_abjad_optimal.csv
 dataset_kata_level2.csv
-model_abjad.pkl
-model_kata_level2.pkl
+*.pkl
+*.bak
+
+# secrets: never commit
+kaggle.json
+access_token
+.env
+
+# gambar referensi pihak ketiga (tidak dipublikasikan)
+images.jpg
+images (1).jpg
